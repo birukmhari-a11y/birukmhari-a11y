@@ -1,4 +1,4 @@
-# Hi, I'm Biruk 👋
+# Hi, I'm Biruk Mehari 👋
 
 I'm an Information Science student at Addis Ababa University and an aspiring software engineer. I enjoy building Android applications, websites, and games while strengthening my programming and database fundamentals.
 
@@ -23,3 +23,7 @@ I'm an Information Science student at Addis Ababa University and an aspiring sof
 ## Education
 
 Information Science, Addis Ababa University
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/biruk-mehari-95b1b0459/)
