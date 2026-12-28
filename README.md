@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Biruk 👋
 
-<!--
-**birukmhari-a11y/birukmhari-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Science student at Addis Ababa University and an aspiring software engineer. I enjoy building Android applications, websites, and games while strengthening my programming and database fundamentals.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Focus |
+| --- | --- |
+| [EthioTelegram](https://github.com/birukmhari-a11y/EthioTelegram) | Android messaging app concept inspired by Telegram for Ethiopian users. |
+| [Real Estate Website](https://github.com/birukmhari-a11y/realestate-website) | A real estate website built as a web development project. |
+
+## Skills and tools
+
+- **Programming:** C, C++, Java, Python, SQL
+- **Development:** Android Studio, HTML, Godot, raylib
+- **Tools:** Git, GitHub, MySQL Workbench, Visual Studio Code
+
+## Currently focused on
+
+- Strengthening data structures, algorithms, and database design.
+- Seeking software engineering internships and opportunities to collaborate on practical projects.
+
+## Education
+
+Information Science, Addis Ababa University
