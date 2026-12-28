@@ -1,5 +1,7 @@
 # Hi, I'm Biruk Mehari 👋
 
+[Projects](#selected-projects) · [Skills](#skills-and-tools) · [Education](#education) · [Connect](#connect) · [All repositories](https://github.com/birukmhari-a11y?tab=repositories)
+
 I'm an Information Science student at Addis Ababa University and an aspiring software engineer. I enjoy building Android applications, websites, and games while strengthening my programming and database fundamentals.
 
 ## Selected projects
