@@ -1,6 +1,6 @@
 # Hi, I'm Biruk Mehari 👋
 
-[Projects](#selected-projects) · [Skills](#skills-and-tools) · [Education](#education) · [Connect](#connect) · [All repositories](https://github.com/birukmhari-a11y?tab=repositories)
+[Projects](#selected-projects) · [Skills](#skills-and-tools) · [Education](#education) · [Connect](#connect) · [All repositories](https://github.com/birukmehari?tab=repositories)
 
 I'm an Information Science student at Addis Ababa University and an aspiring software engineer. I enjoy building Android applications, websites, and games while strengthening my programming and database fundamentals.
 
@@ -8,8 +8,8 @@ I'm an Information Science student at Addis Ababa University and an aspiring sof
 
 | Project | Focus |
 | --- | --- |
-| [EthioTelegram](https://github.com/birukmhari-a11y/EthioTelegram) | Android messaging app concept inspired by Telegram for Ethiopian users. |
-| [Real Estate Website](https://github.com/birukmhari-a11y/realestate-website) | A real estate website built as a web development project. |
+| [EthioTelegram](https://github.com/birukmehari/EthioTelegram) | Android messaging app concept inspired by Telegram for Ethiopian users. |
+| [Real Estate Website](https://github.com/birukmehari/realestate-website) | A real estate website built as a web development project. |
 
 ## Skills and tools
 
